@@ -1,6 +1,6 @@
 {
-  "8.3": "docker.io/library/php:8.3.38-cli@sha256:6dedb52b5293ad31e03a66a6bb513941f293e30c82df8bd0d32aa41cd4558007",
-  "8.4": "docker.io/library/php:8.4.29-cli@sha256:f959fc15738238986c01bd586e502e99a8164cc59a474ab300a578786d4eeebd",
-  "8.5": "docker.io/library/php:8.5.14-cli@sha256:51ddc0d9088b0cbac2864f0d413ec98ba7eed13ffa1c4fcfe1a1b1184290605d",
-  "8.6": "docker.io/library/php:8.6.1-cli@sha256:c1659b52944f69f4d90aea11f5574747697d2ce05ea6a282a831f0a5fe2feb36"
+  "8.3": "docker.io/library/php:8.3.38-cli@sha256:4e00fd55723935b442b0832260c2b0360996496eb2b8a3ea52814fd1348cf864",
+  "8.4": "docker.io/library/php:8.4.29-cli@sha256:6aeb05bd6ee5a04a5c3063aa30c93fa561088ea9bf608e6818686bcc00ad14f6",
+  "8.5": "docker.io/library/php:8.5.14-cli@sha256:190ab2c0f358e58b04db4878a65d9364368bf8af51ee4ba456e2da1d4c1610a4",
+  "8.6": "docker.io/library/php:8.6.1-cli@sha256:e07e7ea88a64660705bd6e63c6d2386d56fa8bc969e3d3be1eb2702e287c7903"
 }
